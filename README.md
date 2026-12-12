@@ -44,7 +44,7 @@ Explore my work and learn more about me:
 
 I'm open to collaborations, freelance projects, and new opportunities. Let's create something amazing!
 
-- 📧 Email: [okasha.code@gmail.com](mailto:okasha.code@gmail.com)
+- 📧 Email: [okasha.labs@gmail.com](mailto:okasha.labs@gmail.com)
 - 📱 Phone: [+92 341 2342629](tel:+923412342629)
 - 💼 LinkedIn: [linkedin.com/in/okashadev](https://www.linkedin.com/in/okasha-nadeem/)
 - 🐦 Twitter: [twitter.com/OkashaDev](https://x.com/OkashaDev)
